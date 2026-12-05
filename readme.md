@@ -50,7 +50,7 @@ threads, renderers. I like software that is small, fast and easy to read.
       A WordPress stack built from scratch with Docker Compose, one service per container.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/adalomer/ft_transcendence"><b>ft_transcendence</b></a><br>
+      <a href="https://github.com/sudaban/ft_transcendence"><b>ft_transcendence</b></a><br>
       <sub>TypeScript · full stack</sub><br><br>
       A real-time multiplayer Pong web app, from backend to UI.
     </td>
