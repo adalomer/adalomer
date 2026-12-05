@@ -89,4 +89,4 @@ completed ───────────────────────�
 
 <br><br>
 
-<sub>Looking for my first professional role in systems or backend work.</sub>
+<sub> Thanks for reading. </sub>
